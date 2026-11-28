@@ -1,0 +1,14 @@
+services:
+  servidor:
+    build: .
+    image: batalla-naval-servidor:1.0
+    container_name: batalla-naval-servidor
+    ports:
+      - "5000:5000"
+    environment:
+      PUERTO: "5000"
+      BATALLA_DATOS: /app/datos
+    volumes:
+      - ./datos:/app/datos
+    tty: true
+    restart: unless-stopped

@@ -1,0 +1,32 @@
+package ar.edu.et32.batallanaval.protocolo;
+
+public enum TipoMensaje {
+
+    LOGIN,
+    LISTAR_SALAS,
+    CREAR_SALA,
+    UNIRSE_SALA,
+    PARTIDA_RAPIDA,
+    CANCELAR_SALA,
+    POSICIONES,
+    DISPARO,
+    CHAT,
+    RENDIRSE,
+    ESTADISTICAS,
+    DESCONECTAR,
+
+    LOGIN_OK,
+    LOGIN_ERROR,
+    INFO,
+    ERROR,
+    SALAS,
+    ESPERANDO_RIVAL,
+    PARTIDA_ENCONTRADA,
+    POSICIONES_OK,
+    POSICIONES_RECHAZADAS,
+    INICIO_PARTIDA,
+    TURNO,
+    RESULTADO_DISPARO,
+    DISPARO_RECIBIDO,
+    FIN_PARTIDA
+}
